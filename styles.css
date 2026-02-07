@@ -1,0 +1,89 @@
+/* Centrado total de la página */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-color: #ffebee; /* Un tono rosado suave */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow: hidden; /* IMPORTANTE: Evita que aparezcan barras de scroll si el botón se mueve al borde */
+}
+
+.contenedor {
+    text-align: center;
+}
+
+.botones {
+    margin-top: 20px;
+}
+
+/* Estilos comunes para ambos botones */
+button {
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+
+#btnSi {
+    background-color: #ff4081;
+    color: white;
+}
+
+#btnSi:hover {
+    transform: scale(1.1); /* Efecto de agrandado al pasar el ratón */
+}
+
+/* El botón NO es el que tiene la "magia" */
+#btnNo {
+    position: absolute; /* OBLIGATORIO: Permite moverlo por toda la pantalla con JS */
+    background-color: #757575;
+    color: white;
+}
+
+/* Ocultamos el mensaje final al inicio */
+#mensajeFinal {
+    display: none;
+}
+
+#mensajeFinal img {
+    max-width: 320px;
+    height: auto;
+    border-radius: 20px;
+    border: 5px solid white;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    margin-top: 15px;
+}
+
+a{
+    padding: 12px 25px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.2s;
+}
+/* Media Query para dispositivos móviles */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.5rem; /* Título un poco más pequeño */
+        padding: 0 10px;   /* Evita que el texto toque los bordes laterales */
+    }
+
+    button, a {
+        padding: 10px 20px;
+        font-size: 1rem;
+    }
+
+    #mensajeFinal img {
+        max-width: 80%; /* La imagen se adapta al ancho del celular */
+        border-width: 3px; /* Bordes un poco más delgados */
+    }
+}
